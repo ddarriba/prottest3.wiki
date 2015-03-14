@@ -1,1 +1,1 @@
-Welcome to the prottest3 wiki!
+ProtTest3 wiki is hosted so far in google code repository. Please visit https://code.google.com/p/prottest3/w/list
